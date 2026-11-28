@@ -1,0 +1,4 @@
+﻿payment_id,student_id,amount,purpose,payment_date,status
+4,4,7000,Кружок,2026-11-20,pending
+8,8,9000,Кружок,2026-11-20,pending
+12,12,11000,Кружок,2026-11-20,pending

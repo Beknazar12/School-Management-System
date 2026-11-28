@@ -1,0 +1,10 @@
+﻿attendance_id,student_id,lesson_id,status
+12,4,3,absent
+15,3,4,absent
+24,8,6,absent
+27,7,7,absent
+30,6,8,absent
+36,12,9,absent
+39,11,10,absent
+42,10,11,absent
+45,9,12,absent
